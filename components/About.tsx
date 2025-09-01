@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const About: React.FC = () => {
@@ -7,7 +6,7 @@ const About: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="order-2 lg:order-1">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">About Data Science Masterminds</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">About Ameego Labs</h2>
             <p className="text-lg text-medium-text mb-6">
               Transform data into success with our tailored approach to data science coaching. We focus on building not just technical skills, but the strategic mindset required to solve real-world business problems and become an invaluable asset to any organization.
             </p>
@@ -25,7 +24,7 @@ const About: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-primary to-accent rounded-full blur-xl"></div>
               <img
                 src="https://picsum.photos/400/400?random=coach"
-                alt="Kunaal Naik, Data Science Coach"
+                alt="Zakaul Haque from Ameego Labs, Data Science Coach"
                 className="relative w-full h-full object-cover rounded-full shadow-2xl"
               />
             </div>

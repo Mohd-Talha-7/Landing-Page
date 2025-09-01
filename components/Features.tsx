@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { features } from '../constants';
 import type { Feature } from '../types';
@@ -29,7 +28,7 @@ const Features: React.FC = () => {
                  <img src="https://picsum.photos/600/500?random=data" alt="Data Visualization" className="rounded-xl shadow-2xl object-cover"/>
             </div>
             <div>
-                <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Why Choose Data Science Masterminds</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Why Choose Ameego Labs</h2>
                 <p className="text-lg text-medium-text mb-8">
                     Our curriculum is designed and taught by industry experts, focusing on the most in-demand skills that companies are looking for right now.
                 </p>

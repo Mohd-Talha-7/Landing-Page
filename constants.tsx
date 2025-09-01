@@ -1,4 +1,3 @@
-
 import React from 'react';
 import type { Service, Feature, Testimonial, Program } from './types';
 
@@ -64,7 +63,7 @@ export const testimonials: Testimonial[] = [
     name: "Michael Chen",
     before: "BI Developer",
     after: "Senior Data Analyst at eComm Giant",
-    story: "Data Science Masterminds helped me pivot my career by focusing on strategic thinking and advanced statistical analysis. The structured curriculum filled all my knowledge gaps.",
+    story: "Ameego Labs helped me pivot my career by focusing on strategic thinking and advanced statistical analysis. The structured curriculum filled all my knowledge gaps.",
     achievement: "Promoted to Senior Role",
     imageUrl: "https://picsum.photos/100/100?random=3"
   }

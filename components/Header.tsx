@@ -27,7 +27,7 @@ const Header: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <a href="#" className="text-2xl font-bold text-white transition-colors hover:text-accent">
-            DSM
+            AL
           </a>
           <nav className="hidden md:flex space-x-8">
             {navLinks.map((link) => (

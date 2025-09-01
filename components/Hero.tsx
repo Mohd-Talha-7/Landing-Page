@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const Hero: React.FC = () => {
@@ -24,7 +23,7 @@ const Hero: React.FC = () => {
                 </a>
             </div>
             <p className="text-medium-text font-semibold">
-                Kunaal Naik, Data Science Coach
+                Zakaul Haque from Ameego Labs, Data Science Coach
             </p>
         </div>
     </section>

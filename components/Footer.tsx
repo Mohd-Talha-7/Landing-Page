@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const Footer: React.FC = () => {
@@ -7,7 +6,7 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
           <p className="text-medium-text text-sm mb-4 md:mb-0">
-            &copy; {new Date().getFullYear()} Data Science Masterminds. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Ameego Labs. All Rights Reserved.
           </p>
           <div className="flex space-x-6">
             <a href="#about" className="text-sm text-medium-text hover:text-white transition-colors">About</a>
